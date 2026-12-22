@@ -6,7 +6,7 @@ An original 16-bit-style top-down educational adventure inspired by the explorat
 - Desktop: Arrow keys or WASD to walk; face a person, item or doorway and press Enter or E. Enter also starts/continues the story and confirms dialogue choices; use arrows to select a choice. Holding Enter cannot advance multiple lines.
 - Touch: Hold a D-pad arrow to walk and tap A to interact. The startup tutorial disappears after movement.
 - Visit houses by entering their doorways; terrain, water and furniture have collision. Follow the quest arrow/marker to the next goal.
-- Voice automatically plays after the first interaction. Mute from the header. Conversations appear in a responsive bottom dock.
+- Voice automatically plays after the first interaction. Mute from the header. Conversations appear inside the 240×160 GBA-ratio game viewport in a retro green-framed, two-line pixel-font dialogue box. Enter completes the current typewriter page, advances the next page/line, or confirms a highlighted choice. Tap the dialogue panel on touch devices. The single Luna voice cue continues across pages.
 - Progress autosaves locally. Continue from the title or use the restart control to begin again.
 
 Four story chapters cover the traditional Parameswara/kancil legend, the growing riverside settlement, Sultanate trade, and 1511. Optional discoveries reward exploration. Wrong choices explain the reason and allow a retry. The adventure returns to grandmother's house for its resolution.
@@ -17,6 +17,7 @@ Four story chapters cover the traditional Parameswara/kancil legend, the growing
 - game-source.zip — complete editable source, original procedural maps and characters, all audio, build tool and engine
 - DECISIONS.md — design and technical notes
 - LICENSE-pixelcore — upstream MIT license
+- LICENSE-font.txt — SIL Open Font License for the embedded Pixelify Sans font (Google Fonts)
 
 The [Pixelcore](https://github.com/xikhar/pixelcore) engine is upstream commit 8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac. Build the editable source with `node build/build-single.mjs index.html --out dist/index.html`, then copy the audio directory alongside it. No external service is needed at playback.
 
