@@ -1,20 +1,28 @@
-# Melaka 1511 — The Lost Port Records
-A small educational browser adventure set in a fictionalised port of Melaka around 1511. Explore a scrolling waterfront, collect three historical journal records by answering questions, and reach the archive.
+# Melaka: The River Remembers
+A fullscreen, non-combat, educational pixel adventure from the traditional founding legend through the growth of the settlement, trade under the Melaka Sultanate, and the Portuguese capture of 1511.
 
-- Move: left/right arrow keys or A/D; Space to jump; E to read a brass sign.
-- Mobile: hold the left/right/jump controls; tap Read near a sign.
-- Wrong answers can be retried. Finish with three records, then restart to replay.
+## Play
+Move with arrows or A/D, jump with Space, and press E to talk to NPCs or use objects. On touch screens, hold the directional controls and tap Interact. Press F or the fullscreen button to enter browser fullscreen where supported. The game already fits the entire viewport. Collect four journal records, review the historical sources, and replay.
+
+## Chapters
+1. Watch Parameswara's legendary encounter beneath the Melaka tree with the mouse-deer and hunting dog.
+2. Help the fishermen and carpenter with material delivery in an early riverside settlement.
+3. Meet the harbour master and merchants; gather trade stories and check evidence.
+4. Preserve written accounts during the historical changes of 1511.
+
+This is a fictional record-keeper's journey, with invented conversations and stylised architecture rather than a literal reconstruction. The founding story is explicitly identified as a traditional legend, not an independently established event. No combat is simulated.
 
 ## Files
-- `index.html` is a self-contained game, built with the genuine [Pixelcore](https://github.com/xikhar/pixelcore) engine (upstream commit `8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac`, MIT).
-- `game-source.zip` contains the editable source (plan, game script, HTML, engine, and build helper).
-- `DECISIONS.md` explains the composition.
-- `LICENSE-pixelcore` preserves the upstream MIT license.
+- index.html — self-contained playable build, requiring no network assets
+- game-source.zip — editable game, four chapter plans, Pixelcore engine and build helper
+- DECISIONS.md — design notes
+- LICENSE-pixelcore — upstream MIT license
+- The bundled [Pixelcore](https://github.com/xikhar/pixelcore) engine uses upstream commit 8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac.
 
-## Historical sources (accessed 23 December 2026)
-- [UNESCO — Melaka and George Town](https://whc.unesco.org/en/list/1223)
+## References
+- [PERZIM Melaka Museum — The Establishment of Melaka](https://icaption.perzim.gov.my/gm-pembukaan-melaka/)
+- [Forest Research Institute Malaysia — The legendary Melaka tree](https://www.frim.gov.my/quicklinks/the-legendary-melaka-tree/)
+- [University of Malaya Museum — Port and Pottery](https://museum.um.edu.my/port-and-pottery-rediscovering-ancient-and-contemporary-ceramics-of-malacca)
+- [UNESCO — Melaka and George Town](https://whc.unesco.org/en/list/1223/)
 - [OpenStax World History — The Malacca Sultanate](https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate)
-- [University of Malaya Museum of Asian Art — Port and pottery](https://museum.um.edu.my/port-and-pottery-rediscovering-ancient-and-contemporary-ceramics-of-malacca)
-- [Cultural Transfers and Transnational Identities in Malacca](https://link.springer.com/chapter/10.1007/978-981-96-3608-2_16)
-
-The route, buildings and protagonist are fictional composites, not archaeological reconstructions. The game does not simulate combat.
+- [MBMB — Melaka Sultanate Palace replica](https://www.mbmb.gov.my/en/tourism/history-places/melaka-sultanate-palace)

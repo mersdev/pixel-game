@@ -1,16 +1,5 @@
-# Decisions
-- **Deliverable:** game, one self-contained HTML, non-combat educational exploration.
-- **Frame:** 480×270, scene 1440×270, integer pixels, side-scrolling camera. Hero 26 px, 3 ports/checkpoints, 14 px marker.
-- **Opening view:** a sunlit Melaka harbor, with merchant ships and riverside timber houses, strolling fictional apprentice.
-- **Input:** Melaka 1511 adventure. Historical facts documented, invented courier and simplified map explicitly fictional.
-- **Planes:** sky gradient, blue-green hills and far sails, mid-plane sea and market rooftops, foreground timber waterfront and packed-earth road.
-- **Shapes:** boats with raised tan sails, timber stilt shops with pitched red roofs, cloth awnings, jars, trees, court hall with tiered roof; timber road and relief stone step.
-- **Forms:** tilted roofs, relief timber, round jars/trees, flat sky.
-- **Materials:** five-tone earth, iron-dark timber, clay red, cream cloth, turquoise sea, leafy green; ridged tiled roofs and worn plank fronts.
-- **Light:** amber afternoon from upper left (125° / 45°); soft teal haze, near fill .58 / far .7.
-- **Motion:** engine hero gait/cloth and jump; three animated marker diamonds; camera and distant ambient flags.
-- **Palette:** muted teal, warm gold/cream, terracotta, deep olive, brass highlights; <256 engine palette colors.
-- **Sound:** mute by default, no music.
-- **Anchor:** none.
-- **Regions:** ship hull/sail, house cladding/roof, palace silhouette, forest hills, hero against roadway.
-- **Out of scope:** combat simulation, fabricated tactical details, modern fort before 1511.
+# Melaka: The River Remembers
+Deliverable: narrative browser game.
+A fictional record keeper observes the traditional founding legend and encounters three different historical eras. The story distinguishes legend from established events and does not reenact combat. Each chapter is separately composed and consistently staged; time transitions are explicit.
+480×270 pixel stage; 960×270 continuous walkable terrain per era. Pixelcore engine renders baked multi-plane relief surfaces, lighting, palette, camera, collision and hero animation. Foreground actors are engine batch primitives, not images. Distinct silhouettes, headcloths, clothes, body proportions, legs and gestural animation; dog and mouse-deer use separate four-legged forms. Timber structures stand on aligned posts with stairs and roof geometry; the royal hall is an imagined timber form, not a confirmed reconstruction.
+Visual mood: forest and river, then expanding timber village, bustling cosmopolitan market, and sombre 1511 waterfront. Dated journal links explain the history. Interaction tasks: watch staged legend, carry supplies, hear merchant accounts and deliver archives. No timed penalties, weapons or violent play.
