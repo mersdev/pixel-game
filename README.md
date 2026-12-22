@@ -3,7 +3,7 @@
 An original 16-bit-style top-down educational adventure inspired by the exploration feel of the Game Boy Advance era. Explore eight interconnected historical and interior maps, meet people and recover four fragments of a fictional grandmother's missing journal.
 
 ## Play
-- Desktop: Arrow keys or WASD to walk; face a person, item or doorway and press E (or Enter).
+- Desktop: Arrow keys or WASD to walk; face a person, item or doorway and press Enter or E. Enter also starts/continues the story and confirms dialogue choices; use arrows to select a choice. Holding Enter cannot advance multiple lines.
 - Touch: Hold a D-pad arrow to walk and tap A to interact. The startup tutorial disappears after movement.
 - Visit houses by entering their doorways; terrain, water and furniture have collision. Follow the quest arrow/marker to the next goal.
 - Voice automatically plays after the first interaction. Mute from the header. Conversations appear in a responsive bottom dock.
