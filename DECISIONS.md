@@ -1,0 +1,16 @@
+# Decisions
+- **Deliverable:** game, one self-contained HTML, non-combat educational exploration.
+- **Frame:** 480×270, scene 1440×270, integer pixels, side-scrolling camera. Hero 26 px, 3 ports/checkpoints, 14 px marker.
+- **Opening view:** a sunlit Melaka harbor, with merchant ships and riverside timber houses, strolling fictional apprentice.
+- **Input:** Melaka 1511 adventure. Historical facts documented, invented courier and simplified map explicitly fictional.
+- **Planes:** sky gradient, blue-green hills and far sails, mid-plane sea and market rooftops, foreground timber waterfront and packed-earth road.
+- **Shapes:** boats with raised tan sails, timber stilt shops with pitched red roofs, cloth awnings, jars, trees, court hall with tiered roof; timber road and relief stone step.
+- **Forms:** tilted roofs, relief timber, round jars/trees, flat sky.
+- **Materials:** five-tone earth, iron-dark timber, clay red, cream cloth, turquoise sea, leafy green; ridged tiled roofs and worn plank fronts.
+- **Light:** amber afternoon from upper left (125° / 45°); soft teal haze, near fill .58 / far .7.
+- **Motion:** engine hero gait/cloth and jump; three animated marker diamonds; camera and distant ambient flags.
+- **Palette:** muted teal, warm gold/cream, terracotta, deep olive, brass highlights; <256 engine palette colors.
+- **Sound:** mute by default, no music.
+- **Anchor:** none.
+- **Regions:** ship hull/sail, house cladding/roof, palace silhouette, forest hills, hero against roadway.
+- **Out of scope:** combat simulation, fabricated tactical details, modern fort before 1511.
