@@ -26,3 +26,8 @@ This is a fictional record-keeper's journey, with invented conversations and sty
 - [UNESCO — Melaka and George Town](https://whc.unesco.org/en/list/1223/)
 - [OpenStax World History — The Malacca Sultanate](https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate)
 - [MBMB — Melaka Sultanate Palace replica](https://www.mbmb.gov.my/en/tourism/history-places/melaka-sultanate-palace)
+
+## Voiced edition
+All 45 spoken cues are locally recorded Microsoft neural voiceovers (Singapore English Luna and Wayne, UK English Oliver and Hollie, Australian English William). The opening gesture unlocks Web Audio. Voice cues are automatically started when the narrator or NPC speaks; advancing, moving, muting, opening the journal or restarting cleanly stops the previous line. The founding scene's animal action is timed to its three narration lines. Captions remain visible with sound off. The six local `audio/*.mp3` files are required for voiceover; gameplay remains functional if audio is unavailable. No request to an external voice service is made during play.
+
+The character art is procedural Pixelcore pixel geometry with individual role-specific clothing, faces, expressions, gestures and props. Each human character, the player, the hunting dog and kancil has a revised silhouette and motion.
